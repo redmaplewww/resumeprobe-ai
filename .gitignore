@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+*.env
+!.env.example
+*.key
+*.pem
+
+# Resume/source data and generated outputs
+*.pdf
+*.doc
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.webp
+projects/
+output/
+reports/
+resumes/
+imports/
+素材/
+简历/
+群友简历/
+优化/
+
+# Logs and run artifacts
+*.log
+review_run*.log
+群友_review*.log
+nul
+*.jsonl
+
+# Build artifacts
+build/
+dist/
+build_tmp/
+dist_tmp/
+build.spec
+*.spec.bak
+
+# Local cache
+.DS_Store
+Thumbs.db
+
+# Local experiments / private evaluation scripts
+test_*.py
+parse_batch*.py
+patch_round2.py
+fix_date_regex.py
+AI全栈工程师简历避雷指南.*
